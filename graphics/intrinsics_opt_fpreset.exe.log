@@ -1,0 +1,349 @@
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe,
+
+ВНЕЗАПНО: signal (8, 0x00): SIGFPE: Грубая ошибка в вычислениях. 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF79248C984 (64-bit), Flags: CMdRe0, Thread: 0x2B98 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF792393B65 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF79239AB86 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txOnSignal()
+# 2 0x00007FF7923A6394 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: _gnu_exception_handler()
+# 3 0x00007FF862ACBDAF in C:\WINDOWS\System32\msvcrt.dll: _C_specific_handler()
+# 4 0x00007FF864A461CF in C:\WINDOWS\SYSTEM32\ntdll.dll: _chkstk()
+# 5 0x00007FF8648F23A7 in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlLocateExtendedFeature()
+# 6 0x00007FF864A45B0E in C:\WINDOWS\SYSTEM32\ntdll.dll: KiUserExceptionDispatcher()
+# 7 0x00007FF7923A07EC in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: mandelbrot()
+# 8 0x00007FF7924176F3 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\user\Downloads\TX\TXLib.h
+Compiled:	Apr 15 2026 23:12:12, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Apr 15 2026 23:12:36
+
+Run file:	D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe
+Directory:	D:\asm\mondelbrot\mandelbro
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe,
+
+ВНЕЗАПНО: signal (8, 0x00): SIGFPE: Грубая ошибка в вычислениях. 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7D07CC984 (64-bit), Flags: CMdRe0, Thread: 0x1290 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF7D06D3B25 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF7D06DAB46 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txOnSignal()
+# 2 0x00007FF7D06E63D4 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: _gnu_exception_handler()
+# 3 0x00007FF862ACBDAF in C:\WINDOWS\System32\msvcrt.dll: _C_specific_handler()
+# 4 0x00007FF864A461CF in C:\WINDOWS\SYSTEM32\ntdll.dll: _chkstk()
+# 5 0x00007FF8648F23A7 in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlLocateExtendedFeature()
+# 6 0x00007FF864A45B0E in C:\WINDOWS\SYSTEM32\ntdll.dll: KiUserExceptionDispatcher()
+# 7 0x00007FF7D06E080C in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: mandelbrot()
+# 8 0x00007FF7D0757723 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\user\Downloads\TX\TXLib.h
+Compiled:	Apr 15 2026 23:13:20, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Apr 15 2026 23:13:27
+
+Run file:	D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe
+Directory:	D:\asm\mondelbrot\mandelbro
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe,
+
+ВНЕЗАПНО: signal (8, 0x00): SIGFPE: Грубая ошибка в вычислениях. 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF61A6DC984 (64-bit), Flags: CMdRe0, Thread: 0x6508 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF61A5E3B25 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF61A5EAB46 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txOnSignal()
+# 2 0x00007FF61A5F63D4 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: _gnu_exception_handler()
+# 3 0x00007FF862ACBDAF in C:\WINDOWS\System32\msvcrt.dll: _C_specific_handler()
+# 4 0x00007FF864A461CF in C:\WINDOWS\SYSTEM32\ntdll.dll: _chkstk()
+# 5 0x00007FF8648F23A7 in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlLocateExtendedFeature()
+# 6 0x00007FF864A45B0E in C:\WINDOWS\SYSTEM32\ntdll.dll: KiUserExceptionDispatcher()
+# 7 0x00007FF61A5F080C in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: mandelbrot()
+# 8 0x00007FF61A667723 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\user\Downloads\TX\TXLib.h
+Compiled:	Apr 15 2026 23:14:15, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Apr 15 2026 23:14:24
+
+Run file:	D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe
+Directory:	D:\asm\mondelbrot\mandelbro
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe,
+
+ВНЕЗАПНО: signal (8, 0x00): SIGFPE: Грубая ошибка в вычислениях. 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF681C3C984 (64-bit), Flags: CMdRe0, Thread: 0x1180 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF681B43B25 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF681B4AB46 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txOnSignal() at C:/Users/user/Downloads/TX/TXLib.h:11338
+# 2 0x00007FF681B563D4 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: _gnu_exception_handler()
+# 3 0x00007FF862ACBDAF in C:\WINDOWS\System32\msvcrt.dll: _C_specific_handler()
+# 4 0x00007FF864A461CF in C:\WINDOWS\SYSTEM32\ntdll.dll: _chkstk()
+# 5 0x00007FF8648F23A7 in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlLocateExtendedFeature()
+# 6 0x00007FF864A45B0E in C:\WINDOWS\SYSTEM32\ntdll.dll: KiUserExceptionDispatcher()
+
+# 7 0x00007FF681B5080C in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: mandelbrot() at C:/Users/user/Downloads/w64devkit/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxintrin.h:133:
+
+    131: _mm256_add_ps (__m256 __A, __m256 __B)
+    132: {
+=>  133:   return (__m256) ((__v8sf)__A + (__v8sf)__B);
+    134: }
+    135: 
+
+# 8 0x00007FF681BC7723 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: main() at D:/asm/mondelbrot/mandelbro/intrinsics_opt.cpp:33:
+
+     31: 
+     32:         txLock ();
+=>   33:         mandelbrot (vram, scale, cntrx, cntry);
+     34:         txUnlock ();
+     35:         
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\user\Downloads\TX\TXLib.h
+Compiled:	Apr 15 2026 23:15:09, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Apr 15 2026 23:15:16
+
+Run file:	D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe
+Directory:	D:\asm\mondelbrot\mandelbro
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe,
+
+ВНЕЗАПНО: signal (8, 0x00): SIGFPE: Грубая ошибка в вычислениях. 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF695E2C984 (64-bit), Flags: CMdRe0, Thread: 0x67B8 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF695D33B25 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF695D3AB46 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txOnSignal() at C:/Users/user/Downloads/TX/TXLib.h:11338
+# 2 0x00007FF695D463D4 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: _gnu_exception_handler()
+# 3 0x00007FF862ACBDAF in C:\WINDOWS\System32\msvcrt.dll: _C_specific_handler()
+# 4 0x00007FF864A461CF in C:\WINDOWS\SYSTEM32\ntdll.dll: _chkstk()
+# 5 0x00007FF8648F23A7 in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlLocateExtendedFeature()
+# 6 0x00007FF864A45B0E in C:\WINDOWS\SYSTEM32\ntdll.dll: KiUserExceptionDispatcher()
+
+# 7 0x00007FF695D4080C in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: mandelbrot() at C:/Users/user/Downloads/w64devkit/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxintrin.h:133:
+
+    131: _mm256_add_ps (__m256 __A, __m256 __B)
+    132: {
+=>  133:   return (__m256) ((__v8sf)__A + (__v8sf)__B);
+    134: }
+    135: 
+
+# 8 0x00007FF695DB7723 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: main() at D:/asm/mondelbrot/mandelbro/intrinsics_opt.cpp:33:
+
+     31: 
+     32:         txLock ();
+=>   33:         mandelbrot (vram, scale, cntrx, cntry);
+     34:         txUnlock ();
+     35:         
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\user\Downloads\TX\TXLib.h
+Compiled:	Apr 15 2026 23:16:51, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Apr 15 2026 23:16:59
+
+Run file:	D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe
+Directory:	D:\asm\mondelbrot\mandelbro
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe,
+
+ВНЕЗАПНО: signal (8, 0x00): SIGFPE: Грубая ошибка в вычислениях. 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF613CEC984 (64-bit), Flags: CMdRe0, Thread: 0x1364 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF613BF3B25 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF613BFAB46 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txOnSignal() at C:/Users/user/Downloads/TX/TXLib.h:11338
+# 2 0x00007FF613C063D4 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: _gnu_exception_handler()
+# 3 0x00007FF862ACBDAF in C:\WINDOWS\System32\msvcrt.dll: _C_specific_handler()
+# 4 0x00007FF864A461CF in C:\WINDOWS\SYSTEM32\ntdll.dll: _chkstk()
+# 5 0x00007FF8648F23A7 in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlLocateExtendedFeature()
+# 6 0x00007FF864A45B0E in C:\WINDOWS\SYSTEM32\ntdll.dll: KiUserExceptionDispatcher()
+
+# 7 0x00007FF613C0080C in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: mandelbrot() at C:/Users/user/Downloads/w64devkit/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxintrin.h:133:
+
+    131: _mm256_add_ps (__m256 __A, __m256 __B)
+    132: {
+=>  133:   return (__m256) ((__v8sf)__A + (__v8sf)__B);
+    134: }
+    135: 
+
+# 8 0x00007FF613C77723 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: main() at D:/asm/mondelbrot/mandelbro/intrinsics_opt.cpp:34:
+
+     32: 
+     33:         txLock ();
+=>   34:         mandelbrot (vram, scale, cntrx, cntry);
+     35:         txUnlock ();
+     36:         
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\user\Downloads\TX\TXLib.h
+Compiled:	Apr 15 2026 23:28:15, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Apr 15 2026 23:28:23
+
+Run file:	D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe
+Directory:	D:\asm\mondelbrot\mandelbro
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe,
+
+ВНЕЗАПНО: signal (8, 0x00): SIGFPE: Грубая ошибка в вычислениях. 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF613CEC984 (64-bit), Flags: CMdRe0, Thread: 0x4784 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF613BF3B25 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF613BFAB46 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: (anonymous namespace)::TX::_txOnSignal() at C:/Users/user/Downloads/TX/TXLib.h:11338
+# 2 0x00007FF613C063D4 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: _gnu_exception_handler()
+# 3 0x00007FF862ACBDAF in C:\WINDOWS\System32\msvcrt.dll: _C_specific_handler()
+# 4 0x00007FF864A461CF in C:\WINDOWS\SYSTEM32\ntdll.dll: _chkstk()
+# 5 0x00007FF8648F23A7 in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlLocateExtendedFeature()
+# 6 0x00007FF864A45B0E in C:\WINDOWS\SYSTEM32\ntdll.dll: KiUserExceptionDispatcher()
+
+# 7 0x00007FF613C0080C in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: mandelbrot() at C:/Users/user/Downloads/w64devkit/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxintrin.h:133:
+
+    131: _mm256_add_ps (__m256 __A, __m256 __B)
+    132: {
+=>  133:   return (__m256) ((__v8sf)__A + (__v8sf)__B);
+    134: }
+    135: 
+
+# 8 0x00007FF613C77723 in D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe: main() at D:/asm/mondelbrot/mandelbro/intrinsics_opt.cpp:34:
+
+     32: 
+     33:         txLock ();
+=>   34:         mandelbrot (vram, scale, cntrx, cntry);
+     35:         txUnlock ();
+     36:         
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\user\Downloads\TX\TXLib.h
+Compiled:	Apr 15 2026 23:28:15, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Apr 15 2026 23:33:48
+
+Run file:	D:\asm\mondelbrot\mandelbro\intrinsics_opt_fpreset.exe
+Directory:	D:\asm\mondelbrot\mandelbro
+
+--------------------------------------------------
